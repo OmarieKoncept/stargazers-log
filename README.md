@@ -1,3 +1,3 @@
 # stargazers-log
-this is a test repository
-how about an egg
+this is a test repository,
+#how about an egg
